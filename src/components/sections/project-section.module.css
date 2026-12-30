@@ -64,13 +64,18 @@
         .row:hover .preview {transform:translate(var(--x,0px),var(--y,0px)) rotate(-3deg)}
     }
     .star,.bars path {transform-origin:center}
-    .lid {transform-origin:3px 7px;transition:transform .35s ease-out}
+    /* Hinge along the back edge from (3, 7) to (12, 2). */
+    .lid {
+        transform-origin: 3px 7px;
+        transform: rotate3d(9, -5, 0, 0deg);
+        transition: transform .4s ease-out;
+    }
     .row:is(:hover,:focus-visible) .star {animation:twinkle .7s ease-out}
     .row:is(:hover,:focus-visible) .bars path {animation:pulse .55s ease-in-out var(--delay,0s) 6 alternate}
     .bars path:nth-child(2) {--delay:-.4s}
     .bars path:nth-child(3) {--delay:-.15s}
     .bars path:nth-child(4) {--delay:-.65s}
-    .row:is(:hover,:focus-visible) .lid {transform:rotate(-26deg)}
+    .row:is(:hover,:focus-visible) .lid {transform:rotate3d(9, -5, 0, -125deg)}
     .row:is(:hover,:focus-visible) .branch {stroke-dasharray:1;animation:merge .65s ease-out}
 }
 @keyframes twinkle {

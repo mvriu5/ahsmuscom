@@ -15,7 +15,7 @@ const projects = [
     {
         name: "Hatch", description: "Container engine", href: "https://hatch.ahsmus.com",
         icon: <>
-            <path d="M3 7v10l9 5 9-5V7M12 12v10"/>
+            <path d="M3 7l9-5 9 5-9 5ZM3 7v10l9 5 9-5V7M12 12v10"/>
             <path className={styles.lid} d="M3 7l9-5 9 5-9 5Z"/>
         </>,
     },
@@ -48,7 +48,7 @@ export function ProjectSection() {
                         rel="noopener noreferrer"
                         onPointerMove={followPointer}
                     >
-                        <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+                        <svg className="overflow-visible" aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
                             {icon}
                         </svg>
                         <span className="text-lg">{name}</span>
