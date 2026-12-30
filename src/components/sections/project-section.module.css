@@ -1,0 +1,82 @@
+.row {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 11px 0;
+    color: var(--color-gray-300);
+    transition: color .2s;
+}
+
+.row:is(:hover, :focus-visible) {color: white}
+.arrow {transition: transform .25s ease-out}
+.preview {display: none}
+
+@media (max-width: 360px) {
+    .row {gap: 8px}
+    .row span:nth-of-type(2) {display: none}
+    .arrow {margin-left: auto}
+}
+
+@media (min-width: 760px) {
+    .preview {
+        display: block;
+        position: absolute;
+        pointer-events: none;
+        z-index: 1;
+        top: 50%;
+        left: calc(100% + 24px);
+        width: clamp(240px, 24vw, 350px);
+        translate: 0 -50%;
+        opacity: 0;
+        overflow: hidden;
+        border-radius: 9px;
+        background: #090e10;
+        box-shadow: 0 12px 40px #0007, 0 0 0 1px #ffffff18;
+        transition: opacity .16s, transform .32s ease-out;
+    }
+    .preview img {width: 100%}
+    .preview code {
+        display: block;
+        padding: 8% 6%;
+        color: #a3f6c4;
+        font-size: clamp(11px, 1vw, 15px);
+        letter-spacing: 0;
+        line-height: 2;
+    }
+    .row:focus-visible .preview {opacity: 1}
+    @media (hover: hover) {
+        .row:hover .preview {opacity: 1}
+        ul:has(.row:hover) .row:not(:hover) .preview {opacity: 0}
+    }
+}
+
+/* On smaller screens the preview sits below the list in the empty column space. */
+@media (min-width: 760px) and (max-width: 1279px) {
+    ul:has(> li > .row) {position: relative}
+    .row {position: static}
+    .preview {top: calc(100% + 28px); left: auto; right: 16px; translate: 0}
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .row:is(:hover,:focus-visible) .arrow {transform:translate(2px,-2px)}
+    @media (hover:hover) {
+        .row:hover .preview {transform:translate(var(--x,0px),var(--y,0px)) rotate(-3deg)}
+    }
+    .star,.bars path {transform-origin:center}
+    .lid {transform-origin:3px 7px;transition:transform .35s ease-out}
+    .row:is(:hover,:focus-visible) .star {animation:twinkle .7s ease-out}
+    .row:is(:hover,:focus-visible) .bars path {animation:pulse .55s ease-in-out var(--delay,0s) 6 alternate}
+    .bars path:nth-child(2) {--delay:-.4s}
+    .bars path:nth-child(3) {--delay:-.15s}
+    .bars path:nth-child(4) {--delay:-.65s}
+    .row:is(:hover,:focus-visible) .lid {transform:rotate(-26deg)}
+    .row:is(:hover,:focus-visible) .branch {stroke-dasharray:1;animation:merge .65s ease-out}
+}
+@keyframes twinkle {
+    35% {transform:rotate(35deg) scale(.6)}
+    70% {transform:rotate(80deg) scale(1.15)}
+    to {transform:rotate(90deg)}
+}
+@keyframes pulse {from {transform:scaleY(.38)} to {transform:scaleY(1.13)}}
+@keyframes merge {from {stroke-dashoffset:1} to {stroke-dashoffset:0}}

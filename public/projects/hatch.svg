@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title">
+<title id="title">Hatch — Linux containers on Windows</title>
+<defs>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#22302e"/></pattern>
+  <pattern id="speed" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="skewX(-28)"><path stroke="#79ffb4" stroke-width="4" d="M0 0V12"/></pattern>
+  <path id="h" d="M0 0H25V37H66V0H91V100H66V61H25V100H0Z"/>
+</defs>
+<rect width="1200" height="300" fill="#090e10"/>
+<path d="M650 0H1200V300H490Z" fill="url(#grid)"/>
+<g transform="translate(78 85) skewX(-10)" fill="#f4f8f6" fill-rule="evenodd">
+  <use xlink:href="#h"/>
+  <path d="M99 100L129 0H175L205 100H178L173 80H131L126 100ZM137 58H167L157 22H147Z"/>
+  <path d="M194 0H288V23H254V100H228V23H194Z"/>
+  <path d="M316 0H388V24H326L320 30V70L326 76H388V100H316L295 79V21Z"/>
+  <use xlink:href="#h" x="402"/>
+</g>
+<text x="60" y="233" font-family="Consolas,monospace" font-size="19" letter-spacing="3" fill="#a6b9b6">LINUX CONTAINERS ON WINDOWS</text>
+<g transform="translate(845 0) skewX(-28)">
+  <path fill="#143829" d="M-35 0H0V300H-35ZM320 0H510V300H320Z"/>
+  <path fill="url(#speed)" d="M-115 0H-50V300H-115ZM270 0H305V300H270Z"/>
+  <path fill="#79ffb4" d="M16 0H98V112H180V0H262V188H16Z"/>
+  <path fill="#39ce86" d="M16 204H98V300H16ZM180 204H262V300H180Z"/>
+  <path fill="#090e10" d="M-210 136H130V141H-210ZM147 164H445V169H147Z"/>
+</g>
+</svg>
