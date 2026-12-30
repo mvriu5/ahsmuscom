@@ -28,14 +28,6 @@ export const metadata: Metadata = {
         type: "website",
         locale: "de_DE",
         siteName: "Marius Ahsmus",
-        images: [
-            {
-                url: "https://ahsmus.com/opengraph_image.jpeg",
-                alt: "Marius Ahsmus",
-                width: 2752,
-                height: 1536,
-            },
-        ],
     },
     twitter: {
         card: "summary_large_image",
@@ -43,14 +35,6 @@ export const metadata: Metadata = {
         description: "Personal portfolio and blog of Marius Ahsmus, a software engineer based in Leipzig.",
         site: "@mvriu5",
         creator: "@mvriu5",
-        images: [
-            {
-                url: "https://ahsmus.com/twitter_image.jpeg",
-                alt: "Marius Ahsmus",
-                width: 1536,
-                height: 1536,
-            },
-        ],
     },
     robots: {
         index: true,
