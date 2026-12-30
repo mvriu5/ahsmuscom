@@ -5,22 +5,22 @@ import styles from "./project-section.module.css"
 
 const projects = [
     {
-        name: "Agentix", description: "AI canvas", href: "https://github.com/mvriu5/agentix",
+        name: "Agentix", description: "AI canvas", href: "https://agentix.ahsmus.com",
         icon: <path className={styles.star} d="M12 2C13.5 9 15 10.5 22 12C15 13.5 13.5 15 12 22C10.5 15 9 13.5 2 12C9 10.5 10.5 9 12 2Z"/>,
     },
     {
-        name: "Groovify", description: "Spotify player", href: "https://github.com/mvriu5/groovify",
+        name: "Groovify", description: "Spotify player", href: "https://groovify.ahsmus.com",
         icon: <g className={styles.bars}><path d="M4 9v6"/><path d="M9 4v16"/><path d="M14 7v10"/><path d="M19 5v14"/></g>,
     },
     {
-        name: "Hatch", description: "Container engine", href: "https://github.com/mvriu5/hatch",
+        name: "Hatch", description: "Container engine", href: "https://hatch.ahsmus.com",
         icon: <>
             <path d="M3 7v10l9 5 9-5V7M12 12v10"/>
             <path className={styles.lid} d="M3 7l9-5 9 5-9 5Z"/>
         </>,
     },
     {
-        name: "Diffy", description: "GitHub dashboard", href: "https://github.com/mvriu5/diffy",
+        name: "Diffy", description: "GitHub dashboard", href: "https://diffy.ahsmus.com",
         icon: <>
             <circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/>
             <path d="M6 8v8"/><path className={styles.branch} pathLength="1" d="M18 8c0 8-12 2-12 8"/>
